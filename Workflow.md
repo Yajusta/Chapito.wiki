@@ -1,1 +1,2 @@
-![Chapito workflow](https://github.com/user-attachments/assets/cf4486f2-3d37-4f4d-90a9-ba5c563ade03)
+
+![Chapito workflow](https://github.com/user-attachments/assets/afde0d72-3e43-4d1f-8ffc-b675897a33af)
